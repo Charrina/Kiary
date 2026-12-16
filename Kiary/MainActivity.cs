@@ -34,7 +34,7 @@ public class MainActivity : Activity
     private static readonly Lazy<Language[]> Languages = new(CreateLanguages);
     private static readonly string[] AiProviders = ["OpenAI", "Anthropic", "Google Gemini", "Ollama"];
     private const string DefaultOllamaUrl = "http://10.0.2.2:11434";
-    private const string DefaultOllamaModel = "llama3.2";
+    private const string DefaultOllamaModel = "qwen3:4b";
     private readonly CultureInfo culture = CultureInfo.GetCultureInfo("de-DE");
     private readonly Color ink = Color.Rgb(41, 75, 112);
     private readonly Color accent = Color.Rgb(201, 223, 242);

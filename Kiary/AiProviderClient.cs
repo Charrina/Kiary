@@ -139,8 +139,10 @@ internal sealed class AiProviderClient
         request.Content = JsonContent(new JsonObject
         {
             ["model"] = model,
+            //["think"] = false,
             ["stream"] = false,
             ["format"] = "json",
+            //["options"] = new JsonObject { ["temperature"] = 0 },
             ["messages"] = new JsonArray(
                 new JsonObject { ["role"] = "system", ["content"] = SystemPrompt },
                 new JsonObject { ["role"] = "user", ["content"] = prompt })
@@ -216,7 +218,7 @@ internal sealed class AiProviderClient
                 "fair" => 5,
                 "needs_improvement" => 6,
                 "poor" => 7,
-                _ => throw new AiProviderException("Die KI-Antwort enthält einen unbekannten Status.")
+                _ => 8
             };
             var explanation = RequiredString(root, "explanation");
             var improvedTranslation = RequiredString(root, "improved_translation");
@@ -235,7 +237,7 @@ internal sealed class AiProviderClient
     {
         if (!element.TryGetProperty(propertyName, out var value) || value.ValueKind != JsonValueKind.String
             || string.IsNullOrWhiteSpace(value.GetString()))
-            throw new AiProviderException($"Die KI-Antwort enthält kein gültiges Feld „{propertyName}“.");
+            return "---";
         return value.GetString()!;
     }
 
