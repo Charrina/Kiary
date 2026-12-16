@@ -7,6 +7,10 @@ using Android.Views;
 using Android.Widget;
 using System.Globalization;
 using System.Runtime.Versioning;
+#if DEBUG
+using System.Text;
+using System.Text.Json;
+#endif
 using ColorStateList = Android.Content.Res.ColorStateList;
 
 namespace Kiary;
@@ -449,9 +453,16 @@ public class MainActivity : Activity
         addEntry.ContentDescription = "Neuen Eintrag erstellen";
         addEntry.Background = PillBackground(accent);
         addEntry.Click += (_, _) => CreateBlankEntry();
+        var addRow = new LinearLayout(this) { Orientation = Orientation.Horizontal };
+        addRow.AddView(addEntry, new LinearLayout.LayoutParams(0, Dp(48), 1));
+#if DEBUG
+        var jsonLayout = new LinearLayout.LayoutParams(Dp(48), Dp(48));
+        jsonLayout.LeftMargin = Dp(6);
+        addRow.AddView(IconButton(Resource.Drawable.document, "Letzte KI-Anfrage und Antwort als JSON anzeigen", (_, _) => ShowLastAiExchange()), jsonLayout);
+#endif
         var addLayout = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MatchParent, Dp(48));
         addLayout.BottomMargin = Dp(12);
-        entries.AddView(addEntry, addLayout);
+        entries.AddView(addRow, addLayout);
     }
 
     private EditText AddLanguageInputRow(LinearLayout card, Language language, string hint, string value, DateTime date, string learningLanguage, string entryId, bool isSource)
@@ -1046,6 +1057,52 @@ public class MainActivity : Activity
         new AlertDialog.Builder(this).SetTitle(title).SetMessage(message)
             .SetPositiveButton("OK", (_, _) => { }).Show();
     }
+
+    #if DEBUG
+    private void ShowLastAiExchange()
+    {
+        var exchange = AiProviderClient.LastExchange;
+        if (exchange == null)
+        {
+            ShowMessage("KI-Anfrage und Antwort", "Es wurde noch keine KI-Anfrage gesendet.");
+            return;
+        }
+
+        var response = exchange.Response == null
+            ? "Noch keine Antwort erhalten oder die Übertragung ist fehlgeschlagen."
+            : $"HTTP {exchange.StatusCode}\n{FormatJson(exchange.Response)}";
+        var message = $"Anfrage (JSON):\n{FormatJson(exchange.Request)}\n\nAntwort:\n{response}";
+        new AlertDialog.Builder(this).SetTitle("KI-Anfrage und Antwort").SetMessage(message)
+            .SetPositiveButton("Kopieren", (_, _) =>
+            {
+                if (GetSystemService(ClipboardService) is not ClipboardManager clipboard)
+                {
+                    ShowMessage("Kopieren fehlgeschlagen", "Die Zwischenablage ist nicht verfügbar.");
+                    return;
+                }
+                clipboard.PrimaryClip = ClipData.NewPlainText("KI-Anfrage und Antwort", message);
+                if (!OperatingSystem.IsAndroidVersionAtLeast(33))
+                    Toast.MakeText(this, "In die Zwischenablage kopiert", ToastLength.Short)?.Show();
+            })
+            .SetNegativeButton("Schließen", (_, _) => { }).Show();
+    }
+
+    private static string FormatJson(string text)
+    {
+        try
+        {
+            using var json = JsonDocument.Parse(text);
+            using var stream = new MemoryStream();
+            using (var writer = new Utf8JsonWriter(stream, new JsonWriterOptions { Indented = true }))
+                json.WriteTo(writer);
+            return Encoding.UTF8.GetString(stream.ToArray());
+        }
+        catch (JsonException)
+        {
+            return text;
+        }
+    }
+#endif
 
     private void DeleteEntry(DateTime date, string language, Entry entry)
     {

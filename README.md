@@ -30,7 +30,7 @@ Schreibe jeden Tag in deiner Sprache und lerne eine weitere Sprache mit direkten
 - **Einfacher Tageswechsel:** Mit den Pfeilen oder der Kalenderauswahl springst du zu jedem Datum.
 - **Spracherkennung:** Sprich deine Einträge direkt in Androids Spracheingabe.
 - **KI-Rückmeldung auf Knopfdruck:** Erhalte einen allgemeinen Status und eine kurze, verständliche Bewertung.
-- **Ausführliche Details:** Grammatik, Wortbedeutungen und alternative Formulierungen werden auf Wunsch eingeblendet.
+- **Ausführliche Details:** Grammatik, Wortbedeutungen und eine verbesserte vollständige Übersetzung werden auf Wunsch eingeblendet.
 - **KI-Anbieter frei wählbar:** OpenAI, Anthropic, Google Gemini oder Ollama.
 - **Lokale Speicherung:** Einträge werden automatisch beim Schreiben gespeichert.
 - **Mehrere Lernsprachen:** Favoriten helfen beim schnellen Wechsel zwischen Sprachen.
@@ -114,6 +114,8 @@ Beim ersten Start nach einer Migration werden vorhandene SQLite-Einträge einmal
 ### Projekt starten
 
 Öffne `Kiary.slnx` und starte das Projekt `Kiary` auf einem Gerät oder Emulator.
+
+In Debug-Builds zeigt das Dokument-Symbol neben **＋** den JSON-Inhalt der zuletzt gesendeten KI-Anfrage und die HTTP-Antwort. Über **Kopieren** lassen sich beide in die Zwischenablage übernehmen. Die Daten bleiben ansonsten nur bis zum Beenden des App-Prozesses im Arbeitsspeicher; API-Schlüssel und HTTP-Header werden nicht angezeigt. Kopierte Inhalte können Tagebuchtexte enthalten und über die Zwischenablage auch außerhalb der App verfügbar sein.
 
 Alternativ über die Kommandozeile:
 
