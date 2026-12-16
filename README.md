@@ -15,11 +15,11 @@ Schreibe jeden Tag in deiner Sprache und lerne eine weitere Sprache mit direkten
 ## 📱 Vorschau
 
 <p align="center">
-  <img src="docs/screenshots/diary.svg" alt="Kiary Tagebuchansicht" width="260">
+  <img src="docs/screenshots/diary.png" alt="Kiary Tagebuchansicht" width="260">
   &nbsp;&nbsp;
-  <img src="docs/screenshots/details.svg" alt="Kiary KI-Details" width="260">
+  <img src="docs/screenshots/details.png" alt="Kiary KI-Details" width="260">
   &nbsp;&nbsp;
-  <img src="docs/screenshots/settings.svg" alt="Kiary Einstellungen" width="260">
+  <img src="docs/screenshots/settings.png" alt="Kiary Einstellungen" width="260">
 </p>
 
 *Illustrative App-Darstellungen – die Gestaltung folgt der Android-Oberfläche von Kiary.*
@@ -63,6 +63,8 @@ Der API-Schlüssel wird in den privaten Android-Einstellungen der App gespeicher
 3. Tippe optional auf das Mikrofon neben einem Feld.
 4. Tippe auf **Senden**, um beide Texte prüfen zu lassen.
 5. Öffne **Details**, wenn du die ausführliche Erklärung sehen möchtest.
+
+Die KI soll Übersetzungen sachlich und streng auf Grammatik, Wortwahl und Bedeutung prüfen. Korrekte Alternativen und optionale Stilverbesserungen werden von echten Fehlern unterschieden. Die fünf Statusstufen reichen von vollständig korrekt bis stark fehlerhaft; es wird keine Punktzahl angezeigt. Die Zuverlässigkeit hängt vom gewählten Modell ab: Auch KI-Bewertungen können Fehler übersehen oder falsche Hinweise geben.
 
 Einträge werden beim Schreiben lokal gespeichert. Das Papierkorb-Symbol löscht den jeweiligen Eintrag sofort ohne Rückfrage.
 

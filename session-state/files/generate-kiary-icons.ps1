@@ -20,7 +20,7 @@ function Draw-RoundedRect($g, $rect, $radius, $brush) {
 	$path.AddArc($rect.X, $rect.Y, $d, $d, 180, 90)
 	$path.AddArc($rect.Right - $d, $rect.Y, $d, $d, 270, 90)
 	$path.AddArc($rect.Right - $d, $rect.Bottom - $d, $d, $d, 0, 90)
-	$path.AddArc($rect.X, $rect.Bottom - $d, $d, $d, 180, 90)
+	$path.AddArc($rect.X, $rect.Bottom - $d, $d, $d, 90, 90)
 	$path.CloseFigure()
 	$g.FillPath($brush, $path)
 	$path.Dispose()

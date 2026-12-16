@@ -647,11 +647,11 @@ public class MainActivity : Activity
         {
             1 => ("◌", "Senden…", Color.Rgb(41, 75, 112)),
             2 => ("◌", "KI denkt…", Color.Rgb(41, 75, 112)),
-            3 => ("★", "Super!", Color.Rgb(16, 163, 127)),
-            4 => ("●", "Okay", Color.Rgb(66, 133, 244)),
-            5 => ("◐", "Naja", Color.Rgb(204, 119, 34)),
-            6 => ("△", "Nicht gut", Color.Rgb(204, 119, 34)),
-            7 => ("×", "Schlecht", Color.Rgb(190, 50, 50)),
+            3 => ("★", "Korrekt", Color.Rgb(16, 163, 127)),
+            4 => ("●", "Korrekt (Stil)", Color.Rgb(66, 133, 244)),
+            5 => ("◐", "Kleine Fehler", Color.Rgb(204, 119, 34)),
+            6 => ("△", "Fehlerhaft", Color.Rgb(204, 119, 34)),
+            7 => ("×", "Stark fehlerhaft", Color.Rgb(190, 50, 50)),
             8 => ("⚠", "KI-Fehler", Color.Rgb(190, 50, 50)),
             _ => ("○", "Bereit", ink)
         };
