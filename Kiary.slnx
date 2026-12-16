@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/files/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Kiary/Kiary.csproj" />
+</Solution>

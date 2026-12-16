@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" rx="28" fill="#F5F9FD"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#294B70">
+	<rect x="20" y="24" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="44" y="55" text-anchor="middle" font-size="25">‹</text>
+	<rect x="76" y="24" width="48" height="48" rx="12" fill="#EAF4FB"/><text x="100" y="56" text-anchor="middle" font-size="22">⚙</text><text x="139" y="55" font-size="20" font-weight="700">Einstellungen</text>
+
+	<text x="24" y="112" font-size="18" font-weight="700">🤖 KI-Anbieter</text>
+	<rect x="24" y="126" width="342" height="58" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="42" y="162" font-size="22">✦</text><text x="82" y="162" font-size="16" font-weight="600">Google Gemini</text><text x="344" y="162" text-anchor="end" font-size="20">⌄</text>
+
+	<text x="24" y="224" font-size="18" font-weight="700">🔑 API-Schlüssel</text>
+	<rect x="24" y="238" width="342" height="58" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="42" y="274" font-size="15" fill="#8294A8">••••••••••••••••</text><text x="344" y="274" text-anchor="end" font-size="18">👁</text>
+
+	<text x="24" y="338" font-size="18" font-weight="700">🌍 Lernsprache</text>
+	<rect x="24" y="352" width="342" height="58" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="42" y="388" font-size="22">🇬🇧</text><text x="82" y="388" font-size="16" font-weight="600">English · Englisch (en)</text><text x="344" y="388" text-anchor="end" font-size="18">🔄️</text>
+
+	<rect x="24" y="430" width="342" height="160" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="42" y="462" font-size="14" font-weight="700">Favoriten</text>
+	<text x="42" y="500" font-size="21">★  🇬🇧  English</text>
+	<text x="42" y="542" font-size="21">★  🇪🇸  Español</text>
+
+	<text x="24" y="636" font-size="14" fill="#617993">Deine Daten bleiben lokal auf deinem Gerät.</text>
+  </g>
+</svg>

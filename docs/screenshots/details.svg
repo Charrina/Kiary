@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" rx="28" fill="#F5F9FD"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#294B70">
+	<rect x="20" y="24" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="44" y="55" text-anchor="middle" font-size="25">‹</text>
+	<rect x="76" y="24" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="100" y="56" text-anchor="middle" font-size="23">🇬🇧</text>
+	<rect x="132" y="24" width="166" height="48" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="215" y="53" text-anchor="middle" font-size="15" font-weight="600">Mittwoch, 16. Dezember 2026</text>
+	<rect x="306" y="24" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="330" y="55" text-anchor="middle" font-size="25">›</text>
+
+	<rect x="24" y="112" width="342" height="64" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="38" y="149" font-size="16">Heute habe ich viel gelernt.</text><text x="344" y="149" text-anchor="end" font-size="15">🎤</text>
+	<rect x="24" y="192" width="342" height="64" rx="12" fill="#FFF" stroke="#B0CCE5"/><text x="38" y="229" font-size="16">Today I learned a lot.</text><text x="344" y="229" text-anchor="end" font-size="15">🎤</text>
+
+	<rect x="24" y="276" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="48" y="307" text-anchor="middle" font-size="22">➤</text>
+	<text x="195" y="307" text-anchor="middle" font-size="15" font-weight="700" fill="#10A37F">★  Super!</text>
+	<rect x="318" y="276" width="48" height="48" rx="12" fill="#C9DFF2"/><text x="342" y="306" text-anchor="middle" font-size="20">🗑</text>
+
+	<rect x="24" y="344" width="342" height="48" rx="12" fill="#EAF4FB"/><text x="38" y="374" font-size="15" font-weight="700">Sehr natürlicher Satz – gut formuliert.</text>
+	<text x="38" y="418" font-size="14" font-weight="700">⌃ Details</text>
+
+	<rect x="24" y="438" width="342" height="240" rx="12" fill="#FFF" stroke="#B0CCE5"/>
+	<text x="38" y="470" font-size="14" font-weight="700">Grammatik</text><text x="38" y="494" font-size="14">„I learned“ ist hier natürlich und korrekt.</text>
+	<text x="38" y="530" font-size="14" font-weight="700">Wortbedeutungen</text><text x="38" y="554" font-size="14">learned = gelernt; a lot = viel</text>
+	<text x="38" y="590" font-size="14" font-weight="700">Alternativen</text><text x="38" y="614" font-size="14">• I learnt a lot today.</text><text x="38" y="638" font-size="14">• Today was very educational.</text>
+  </g>
+</svg>
