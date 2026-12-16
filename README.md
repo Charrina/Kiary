@@ -59,12 +59,12 @@ Der API-Schlüssel wird in den privaten Android-Einstellungen der App gespeicher
 ### 4. Eintrag schreiben
 
 1. Tippe auf **＋**, um einen neuen Eintrag anzulegen.
-2. Trage einen Text in deiner Systemsprache und einen Text in deiner Zielsprache ein.
+2. Trage einen Text in deiner Systemsprache ein und optional eine Übersetzung in deiner Zielsprache.
 3. Tippe optional auf das Mikrofon neben einem Feld.
-4. Tippe auf **Senden**, um beide Texte prüfen zu lassen.
-5. Öffne **Details**, wenn du die ausführliche Erklärung sehen möchtest.
+4. Tippe auf **Senden**. Mit einer Übersetzung erhältst du eine Bewertung; ohne Übersetzung erstellt die KI interessante Vokabeln samt Übersetzung, notwendige Grammatik und eine Beispielübersetzung.
+5. Öffne **Details**, wenn du die ausführliche Rückmeldung oder Lernhilfe sehen möchtest.
 
-Die KI soll Übersetzungen sachlich und streng auf Grammatik, Wortwahl und Bedeutung prüfen. Korrekte Alternativen und optionale Stilverbesserungen werden von echten Fehlern unterschieden. Die fünf Statusstufen reichen von vollständig korrekt bis stark fehlerhaft; es wird keine Punktzahl angezeigt. Die Zuverlässigkeit hängt vom gewählten Modell ab: Auch KI-Bewertungen können Fehler übersehen oder falsche Hinweise geben.
+Die KI soll Übersetzungen sachlich und streng auf Grammatik, Wortwahl und Bedeutung prüfen. Korrekte Alternativen und optionale Stilverbesserungen werden von echten Fehlern unterschieden. Die fünf Statusstufen reichen von vollständig korrekt bis stark fehlerhaft; es wird keine Punktzahl angezeigt. Ist das Feld der Lernsprache leer, erstellt die KI stattdessen eine Lernhilfe. Die Zuverlässigkeit hängt vom gewählten Modell ab: Auch KI-Bewertungen können Fehler übersehen oder falsche Hinweise geben.
 
 Einträge werden beim Schreiben lokal gespeichert. Das Papierkorb-Symbol löscht den jeweiligen Eintrag sofort ohne Rückfrage.
 

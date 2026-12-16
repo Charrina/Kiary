@@ -421,6 +421,7 @@ public class MainActivity : Activity
                 summary.SetPadding(Dp(8), Dp(4), Dp(8), Dp(4));
                 card.AddView(summary);
                 var explanation = Text(entry.Explanation, 14);
+                explanation.SetTextIsSelectable(true);
                 explanation.Visibility = ViewStates.Gone;
                 var explanationToggle = NavigationItem("⌄ Details", 14, "Ausführliche KI-Erklärung ein- oder ausklappen", (_, _) => { });
                 explanationToggle.Visibility = string.IsNullOrWhiteSpace(entry.Explanation) ? ViewStates.Gone : ViewStates.Visible;
@@ -570,11 +571,10 @@ public class MainActivity : Activity
     private async Task SendEntry(DateTime date, string language, Entry entry, EditText source, EditText target,
         TextView status, TextView summary, TextView explanation, TextView explanationToggle, ImageButton send)
     {
-        if (string.IsNullOrWhiteSpace(source.Text) || string.IsNullOrWhiteSpace(target.Text))
+        if (string.IsNullOrWhiteSpace(source.Text))
         {
-            var missing = string.IsNullOrWhiteSpace(source.Text) ? source : target;
-            missing.Error = "Bitte beide Sprachfelder ausfüllen.";
-            missing.RequestFocus();
+            source.Error = "Bitte zuerst einen Text in deiner Systemsprache eingeben.";
+            source.RequestFocus();
             return;
         }
 
@@ -664,6 +664,7 @@ public class MainActivity : Activity
             6 => ("△", "Fehlerhaft", Color.Rgb(204, 119, 34)),
             7 => ("×", "Stark fehlerhaft", Color.Rgb(190, 50, 50)),
             8 => ("⚠", "KI-Fehler", Color.Rgb(190, 50, 50)),
+            9 => ("✦", "Lernhilfe bereit", Color.Rgb(66, 133, 244)),
             _ => ("○", "Bereit", ink)
         };
         status.Text = $"{icon}  {label}";
